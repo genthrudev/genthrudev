@@ -26,7 +26,7 @@
 <path d="M14 40V14H40 M1160 14H1186V40 M1186 400V426H1160 M40 426H14V400" fill="none" stroke="#ff0033" stroke-width="2"/>
 <text x="60" y="66" class="mono" font-size="14" fill="#ff0033" letter-spacing="3">// GENTHRUDEV.EXE — ROBLOX GAME DEVELOPER</text>
 <g transform="translate(1140 61)"><circle r="5" fill="#2bff7a" class="pulse"/><text x="-14" y="5" text-anchor="end" class="mono" font-size="13" fill="#2bff7a" letter-spacing="2">OPEN FOR COMMISSIONS</text></g>
-<g class="sans" font-weight="900" font-size="132" letter-spacing="-6">
+<g class="sans" font-weight="900" font-size="104" letter-spacing="-4">
   <text x="54" y="232" fill="#22e6ff" class="g1">GENTHRU<tspan fill="#22e6ff">DEV</tspan></text>
   <text x="54" y="232" fill="#ffe14d" class="g2">GENTHRU<tspan>DEV</tspan></text>
   <text x="54" y="232" fill="#ff0033">GENTHRU<tspan fill="#ff0033" fill-opacity=".45">DEV</tspan></text>

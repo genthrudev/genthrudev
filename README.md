@@ -17,10 +17,7 @@
 
 <img src="./assets/div-process.svg" width="100%" alt="02 — How I work" />
 
-> **▸ Server-authoritative Luau** — the client is never trusted with damage, currency or data.
-> **▸ Version-controlled** — every project lives in Git via Rojo, so nothing is lost and every change is traceable.
-> **▸ Mobile-tested** — performance-checked on phone layouts before handoff.
-> **▸ Progress you can see** — regular updates with clips, not just "it's done".
+<img src="./assets/process.svg" width="100%" alt="Server-authoritative · Version-controlled · Mobile-tested · Progress you can see" />
 
 <br/>
 
