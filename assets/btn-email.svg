@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="44" viewBox="0 0 256 44">
+<rect x="1" y="1" width="254" height="42" rx="21" fill="#07050a" stroke="#ff0033" stroke-width="2"/>
+<g transform="translate(18 12) scale(.83)" color="#ff0033"><path fill="currentColor" d="M2 5.5A1.5 1.5 0 0 1 3.5 4h17A1.5 1.5 0 0 1 22 5.5v13a1.5 1.5 0 0 1-1.5 1.5h-17A1.5 1.5 0 0 1 2 18.5zm2.2.5L12 11.6 19.8 6zM4 8.1V18h16V8.1l-8 5.7z"/></g>
+<text x="46" y="27.5" font-family="'Inter Tight','Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="800" fill="#ff0033" letter-spacing="1.5">GENTHRUDEV@GMAIL.COM</text>
+</svg>

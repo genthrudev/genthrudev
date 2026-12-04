@@ -1,48 +1,49 @@
-<div align="center">
+<a href="https://genthrudev.github.io"><img src="./assets/header.svg" width="100%" alt="GENTHRUDEV — Roblox game developer. Open for commissions." /></a>
 
-<img src="https://genthrudev.github.io/assets/avatar-256.jpg" width="160" alt="GenthruDev" />
+<p align="center">
+  <a href="https://genthrudev.github.io"><img src="./assets/btn-portfolio.svg" height="40" alt="Play the portfolio" /></a>&nbsp;
+  <a href="https://www.roblox.com/users/11858704544/profile"><img src="./assets/btn-roblox.svg" height="40" alt="Roblox" /></a>&nbsp;
+  <a href="https://discord.com/app"><img src="./assets/btn-discord.svg" height="40" alt="Discord: genthrudev" /></a>&nbsp;
+  <a href="mailto:genthrudev@gmail.com"><img src="./assets/btn-email.svg" height="40" alt="genthrudev@gmail.com" /></a>
+</p>
 
-# GENTHRU<span>DEV</span>
+<br/>
 
-**Roblox game developer — building worlds you can feel.** 🐉
+<img src="./assets/div-services.svg" width="100%" alt="01 — What I take on" />
 
-[![Portfolio](https://img.shields.io/badge/PLAY_THE_PORTFOLIO-ff0033?style=for-the-badge&logo=threedotjs&logoColor=white)](https://genthrudev.github.io)
-[![Roblox](https://img.shields.io/badge/Roblox-000000?style=for-the-badge&logo=roblox&logoColor=white)](https://www.roblox.com/users/11858704544/profile)
-[![Discord](https://img.shields.io/badge/Discord-genthrudev-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/app)
-[![Email](https://img.shields.io/badge/Email-genthrudev%40gmail.com-ff0033?style=for-the-badge&logo=gmail&logoColor=white)](mailto:genthrudev@gmail.com)
+<img src="./assets/services.svg" width="100%" alt="Combat & abilities · Gameplay systems · UI scripting · Animation" />
 
-🟢 **Open for commissions**
+<br/>
 
-</div>
+<img src="./assets/div-process.svg" width="100%" alt="02 — How I work" />
 
----
+> **▸ Server-authoritative Luau** — the client is never trusted with damage, currency or data.
+> **▸ Version-controlled** — every project lives in Git via Rojo, so nothing is lost and every change is traceable.
+> **▸ Mobile-tested** — performance-checked on phone layouts before handoff.
+> **▸ Progress you can see** — regular updates with clips, not just "it's done".
 
-### 🗡️ What I do
-- **Gameplay & combat systems in Luau** — hitboxes, combos, abilities, progression
-- **Animation in Blender** — characters, cutscenes and story shorts
+<br/>
 
-### 🛠️ What I take on
-- Combat & ability systems
-- Gameplay systems — progression, data saving, round/match logic
-- UI scripting
-- Animation (Blender)
+<img src="./assets/div-building.svg" width="100%" alt="03 — Now building" />
 
-### 🧭 How I work
-- **Server-authoritative Luau** — the client is never trusted with damage, currency or data
-- **Version-controlled** — every project lives in Git via Rojo, so nothing is lost and every change is traceable
-- **Mobile-tested** and performance-checked before handoff
-- **Regular progress updates** with clips, not just "it's done"
+<img src="./assets/building.svg" width="100%" alt="Shadow Uprising — Roblox experience, in development" />
 
-### ⚔️ In development
-- **Shadow Uprising** — Roblox experience
+<br/>
 
-
-![Luau](https://img.shields.io/badge/Luau-00A2FF?style=flat-square&logo=lua&logoColor=white)
-![Roblox Studio](https://img.shields.io/badge/Roblox_Studio-000000?style=flat-square&logo=roblox&logoColor=white)
-![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white)
+<img src="./assets/div-toolbox.svg" width="100%" alt="04 — Toolbox" />
 
-<div align="center">
+<p>
+  <img src="https://img.shields.io/badge/LUAU-07050a?style=for-the-badge&logo=lua&logoColor=ff0033" alt="Luau" />
+  <img src="https://img.shields.io/badge/ROBLOX_STUDIO-07050a?style=for-the-badge&logo=roblox&logoColor=ff0033" alt="Roblox Studio" />
+  <img src="https://img.shields.io/badge/ROJO-07050a?style=for-the-badge&logo=git&logoColor=ff0033" alt="Rojo + Git" />
+  <img src="https://img.shields.io/badge/BLENDER-07050a?style=for-the-badge&logo=blender&logoColor=ff0033" alt="Blender" />
+</p>
 
-<sub>Ride the dragon → <a href="https://genthrudev.github.io">genthrudev.github.io</a></sub>
+<br/>
 
-</div>
+<img src="./assets/div-contact.svg" width="100%" alt="05 — Send a raven" />
+
+**Got a quest?** Commissions, collabs and studio roles — combat, gameplay systems, UI and animation.
+Rates on request: message **`genthrudev`** on Discord or email **genthrudev@gmail.com**.
+
+<a href="https://genthrudev.github.io"><img src="./assets/footer.svg" width="100%" alt="Ride the dragon → genthrudev.github.io" /></a>
