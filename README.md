@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://genthrudev.github.io/favicon.svg" width="88" alt="GenthruDev slime" />
+<img src="https://genthrudev.github.io/assets/avatar-256.jpg" width="160" alt="GenthruDev" />
 
 # GENTHRU<span>DEV</span>
 
@@ -20,6 +20,18 @@
 ### 🗡️ What I do
 - **Gameplay & combat systems in Luau** — hitboxes, combos, abilities, progression
 - **Animation in Blender** — characters, cutscenes and story shorts
+
+### 🛠️ What I take on
+- Combat & ability systems
+- Gameplay systems — progression, data saving, round/match logic
+- UI scripting
+- Animation (Blender)
+
+### 🧭 How I work
+- **Server-authoritative Luau** — the client is never trusted with damage, currency or data
+- **Version-controlled** — every project lives in Git via Rojo, so nothing is lost and every change is traceable
+- **Mobile-tested** and performance-checked before handoff
+- **Regular progress updates** with clips, not just "it's done"
 
 ### ⚔️ In development
 - **Shadow Uprising** — Roblox experience
